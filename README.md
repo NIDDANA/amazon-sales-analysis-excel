@@ -40,7 +40,7 @@ E-commerce businesses need a clear way to monitor sales, profitability, customer
 
 | Dashboard element | What it helps analyze |
 |---|---|
-| KPI cards | Total sales, sales targets, total profit, total orders, delivery rate, and average orders/value |
+| KPI cards | Total sales, sales targets, total profit, total orders, delivery rate, and average order value |
 | Sales by Region | Sales contribution by geographical region |
 | Payment Method | Sales grouped by payment method |
 | Sales by Category | Sales contribution by product category |
@@ -75,7 +75,7 @@ The supplied dashboard screenshot is filtered to **January** and the **North** r
 | Total Profit | 82K |
 | Total Orders | 20 |
 | Delivery Rate | 45% |
-| Avg Orders (dashboard label) | 12K |
+| Average Order Value (Pivot Table label) | 12K |
 
 These are values visible in the filtered screenshot, not confirmed full-dataset totals. The dashboard can be explored using its Month and Region slicers.
 
@@ -93,7 +93,6 @@ These are values visible in the filtered screenshot, not confirmed full-dataset 
 | File | Description |
 |---|---|
 | `E-Commerce-Dataset.xlsm` | Main Excel macro-enabled project workbook |
-| `E-Commerce-Dataset(AutoRecovered).xlsm` | Auto-recovered copy currently included in the repository |
 | `Dashboard.png` | Dashboard screenshot |
 | `Pivot Tables.png` | Pivot Table analysis screenshot |
 | `README.md` | Project documentation |
