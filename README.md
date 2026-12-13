@@ -10,7 +10,7 @@ An interactive Excel dashboard for exploring e-commerce sales performance, profi
 
 ## Pivot Table Analysis
 
-![Pivot Table Analysis](%20Pivot%20Tables.png)
+![Pivot Table Analysis](Pivot%20Tables.png)
 
 ## Business Problem
 
